@@ -1,0 +1,44 @@
+[[workspace]]
+name = "1"
+icon = "󰈹"
+image = "/usr/share/icons/Papirus/48x48/apps/firefox.svg"
+
+[[workspace]]
+name = "2"
+icon = "󰨞"
+image = "/usr/share/icons/Papirus/48x48/apps/code.svg"
+
+[[workspace]]
+name = "3"
+icon = ""
+image = "/usr/share/icons/Papirus/48x48/apps/terminal.svg"
+
+[[workspace]]
+name = "4"
+icon = "󰉋"
+image = "/usr/share/icons/Papirus/48x48/apps/file-manager.svg"
+
+[[workspace]]
+name = "5"
+icon = "󰭹"
+image = "/usr/share/icons/Papirus/48x48/apps/telegram.svg"
+
+[[workspace]]
+name = "6"
+icon = "󰝚"
+image = "/usr/share/icons/Papirus/48x48/apps/spotify.svg"
+
+[[workspace]]
+name = "7"
+icon = "󰊗"
+image = "/usr/share/icons/Papirus/48x48/apps/steam.svg"
+
+[[workspace]]
+name = "8"
+icon = ""
+image = "/usr/share/icons/Papirus/48x48/apps/preferences-system.svg"
+
+[[workspace]]
+name = "9"
+icon = "󰈙"
+image = "/usr/share/icons/Papirus/48x48/apps/libreoffice-main.svg"
